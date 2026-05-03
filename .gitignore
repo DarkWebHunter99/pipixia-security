@@ -1,0 +1,44 @@
+# === 敏感配置与凭证 ===
+openclaw.json
+credentials/
+identity/
+
+# === 运行时数据 ===
+agents/
+browser/
+logs/
+cron/runs/
+devices/
+media/
+tasks/
+flows/
+memory/
+update-check.json
+.openclaw/workspace/
+
+# === Session 数据 ===
+*.jsonl
+*.jsonl.lock
+*.jsonl.deleted.*
+*.jsonl.reset.*
+*.trajectory-path.json
+
+# === 备份与临时文件 ===
+*.tmp
+*.temp
+*.bak
+*.bak.*
+*.clobbered.*
+*.last-good
+Thumbs.db
+.DS_Store
+.clawhub/
+
+# === Node ===
+node_modules/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "547f04b6-dcee-4c1e-b9a2-87fe96935bbf",
+      "agentId": "main",
+      "sessionKey": "agent:main:cron-daily-report",
+      "name": "皮皮虾学习汇报",
+      "enabled": true,
+      "createdAtMs": 1777141934002,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 22 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "session:cron-daily-report",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "这是皮皮虾的每日学习汇报时间。检查 .learnings/LEARNINGS.md 和 memory/ 目录，总结今天学了什么、练了什么、评分有什么变化、下一步计划。给霸王虾一个简洁的汇报。",
+        "timeoutSeconds": 120
+      },
+      "delivery": {
+        "mode": "announce"
+      },
+      "state": {}
+    }
+  ]
+}

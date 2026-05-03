@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "jobs": {
+    "547f04b6-dcee-4c1e-b9a2-87fe96935bbf": {
+      "updatedAtMs": 1777823677924,
+      "state": {
+        "nextRunAtMs": 1777903200000,
+        "lastRunAtMs": 1777823572839,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 105085,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 3,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
+      }
+    }
+  }
+}
